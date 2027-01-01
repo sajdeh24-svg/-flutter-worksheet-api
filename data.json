@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "username": "student",
+      "password": "1234",
+      "name": "Student"
+    }
+  ],
+  "message": "ok"
+}
